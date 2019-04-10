@@ -1,5 +1,3 @@
-## Enfermedades raras (nomenclatura Orphanet)
-
 ### Descripción
 Aplicando la técnica de web scraping en el portal [www.orpha.net](www.orpha.net), se obtiene información útil para la creación de un conjunto de datos en el dominio específico de las enfermedades raras (ER).
 
