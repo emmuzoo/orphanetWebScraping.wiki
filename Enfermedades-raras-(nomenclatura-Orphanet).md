@@ -34,19 +34,16 @@ El conjunto de datos consta de trece atributos obtenidos de la página web espec
 </p>
 
 ### Agradecimientos
-Presentar al propietario del conjunto de datos. Es necesario incluir citas de investigación o análisis anteriores (si los hay).
+El propietario de los datos es Orphanet. Agradecemos el compromiso de mantener la nomenclatura para las enfermedades raras y así mejorar la visibilidad de las mismas.
 
 ### Inspiración
 Explique por qué es interesante este conjunto de datos y qué preguntas se pretenden responder.
 
 ### Licencia
-Seleccione una de estas licencias para su dataset y explique el motivo de su selección:
-    * Released Under CC0: Public Domain License
-    * Released Under CC BY-NC-SA 4.0 License
-    * Released Under CC BY-SA 4.0 License
-    * Database released under Open Database License, individual contents under Database Contents License
-    * Other (specified above)
-    * Unknown License
+Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
+1. Se debe reconocer y citar la obra del autor, reconociendo el trabajo y las aportaciones originales.
+2. Solo para fines no comerciales, ya que las enfermedades raras carecen de recursos suficientes para realizar investigación y desarrollo.
+3. La publicación de obras se hará bajo una licencia idéntica a la licencia que regula la obra original, por lo que se perpetua la filosofía del autor.
 
 | Contribuciones              | Firma                      |
 |-----------------------------|----------------------------|
