@@ -14,5 +14,5 @@ a......
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png"/><br>
-  <b>Imagen 1.</b> Enfermedades raras &lt;https://www.rarediseasereview.org&gt;
+  <b>Imagen 1.</b> Enfermedades raras (<a href="https://www.rarediseasereview.org">www.rarediseasereview.org</a>)
 </p>
