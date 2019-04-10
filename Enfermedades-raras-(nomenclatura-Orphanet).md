@@ -11,6 +11,7 @@ Enfermedades raras (nomenclatura Orphanet)
 
 ### Descripción del conjunto de datos
 El conjunto de datos consta de trece atributos obtenidos de la página web especifica de cada una de las ER, el periodo de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
+
 | Atributo     | Descripción                                                                 |
 |--------------|-----------------------------------------------------------------------------|
 | orphan       | Número orphan para identificar unívocamente la ER                           |
