@@ -13,5 +13,6 @@ Enfermedades raras (nomenclatura Orphanet)
 a......
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png" alt="Enfermedades raras"/>
+  <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png"/><br>
+  <b>Imagen 1.</b> Enfermedades raras &lt;https://www.rarediseasereview.org&gt;
 </p>
