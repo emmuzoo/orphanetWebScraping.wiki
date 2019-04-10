@@ -12,5 +12,4 @@ Enfermedades raras (nomenclatura Orphanet)
 
 a......
 
-### Representación gráfica
 ![Enfermedades Raras](https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png)
