@@ -2,7 +2,7 @@
 
 ### Descripción
 
-Aplicando la técnica de web scraping en el portal [www.orpha.net](www.orpha.net), se obtiene información útil para la generación de un conjunto de datos que corresponde a las enfermedades raras (ER) presentadas en dicho portal.
+Aplicando la técnica de web scraping en el portal [www.orpha.net](www.orpha.net), se obtiene información útil para la creación de un data set en el dominio específico de las enfermedades raras (ER).
 
 ### Título
 
