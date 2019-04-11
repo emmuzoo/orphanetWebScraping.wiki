@@ -1,13 +1,24 @@
-### Descripción
-Aplicando la técnica de web scraping en el portal [www.orpha.net](www.orpha.net), se obtiene información útil para la creación de un conjunto de datos en el dominio específico de las enfermedades raras (ER).
-
 ### Contexto
 Este conjunto de datos se centra en las enfermedades raras con nomenclatura Orphanet. La enfermedad rara puede ser un trastorno, un síndrome de malformación, un síndrome clínico, una anomalía morfológica o biológica o una situación clínica particular que afecta a menos de 5 personas en una población de 10,000. Aproximadamente existen entre 6,000 y 8,000 enfermedades raras conocidas.
 
-Orphanet se encarga de mantener la nomenclatura de las enfermedades raras, esencial para mejorar la visibilidad e impulsar investigaciones que descubran mejores diagnósticos, tratamientos y cuidados para los afectados. Cada enfermedad rara con nomenclatura Orphanet tiene un identificador único y estable, conocido como el número ORPHA.
+Orphanet se encarga de mantener la nomenclatura de las enfermedades raras (ER), esencial para mejorar la visibilidad e impulsar investigaciones que descubran mejores diagnósticos, tratamientos y cuidados para los afectados. Cada enfermedad rara con nomenclatura Orphanet tiene un identificador único y estable, conocido como el número ORPHA.
+
+El portal de Orphanet [www.orpha.net](www.orpha.net) permite obtener a los usuarios acceder a la información de las ERs además de los genes, signos y síntomas, discapacidades asociadas a las ERs a través de un formulario de búsqueda.
 
 ### Título
 Enfermedades raras (nomenclatura Orphanet)
+
+### Descripción
+Para realizar esta trabajo se aplica la técnica de web scraping en la página de [búsqueda de enfermedades raras](https://www.orpha.net/consor/cgi-bin/Disease_Search.php?lng=ES&search=Disease_Search_List) para recuperar la información asociada a cada ER.
+
+En la página de "**búsqueda de ERs**" se accedemos a cada uno de los enlaces de la lista alfabética (ALPHABETICAL LIST) de ERs.
+Cada enlace mostrará una página con un listado de ER. Seguimos cada enlace para acceder a la información particular de cada ER. 
+
+En la página de cada ER se recupera la siguiente información.
+1. Se recupera el nombre de la enfermedad del título de página.
+2. Se recupera la información de la ER (OrphanNum, Synonyms, Prevalence, Age Of Onset, ICD10, OMIM, UMLS MeSH, MedDRA,) de la sección "ORPHA:<OrphaNum>". Donde OrphaNum es el número orphan de un ER.
+3. Se recupera el enlace a PubMed del enlace "Publications in PubMed" en la sección "Additional information".
+4. Se recupera el enlace de la página actual de la ER.
 
 ### Descripción del conjunto de datos
 El conjunto de datos consta de trece atributos obtenidos de la página web especifica de cada una de las ER, el periodo de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
