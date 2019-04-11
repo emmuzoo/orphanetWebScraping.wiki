@@ -20,6 +20,14 @@ En la página de cada ER se recupera la siguiente información.
 3. Se recupera el enlace a PubMed del enlace "Publications in PubMed" en la sección "Additional information".
 4. Se recupera el enlace de la página actual de la ER.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/alphabetical_list.png"/><br>
+  <b>Imagen 1.</b> Listado alfabético <br>
+<img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/disease.png"/><br>
+  <b>Imagen 2.</b> Campos recolectados de la pagina de la enfermedad rara "Toxic oil syndrome"<br>
+<img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/aditional_information.png"/><br>
+  <b>Imagen 3.</b> Campos recolectado del apartado "Additional information" de la enfermedad rara "Toxic oil syndrome"
+</p>
 ### Descripción del conjunto de datos
 El conjunto de datos consta de trece atributos obtenidos de la página web especifica de cada una de las ER, el periodo de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
 
@@ -41,7 +49,7 @@ El conjunto de datos consta de trece atributos obtenidos de la página web espec
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png"/><br>
-  <b>Imagen 1.</b> Enfermedades raras (<a href="https://www.rarediseasereview.org">www.rarediseasereview.org</a>)
+  <b>Imagen 4.</b> Enfermedades raras (<a href="https://www.rarediseasereview.org">www.rarediseasereview.org</a>)
 </p>
 
 ### Agradecimientos
