@@ -21,7 +21,6 @@ En la página de cada ER se recupera la siguiente información.
 4. Se recupera el enlace de la página actual de la ER.
 
 <br>
-<br>
 <p align="center">
   <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/alphabetical_list.PNG"/><br>
   <b>Imagen 1.</b> Listado alfabético
@@ -33,7 +32,6 @@ En la página de cada ER se recupera la siguiente información.
 <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/aditional_information.PNG"/><br>
   <b>Imagen 2. y 3.</b> Campos recolectado de la pagina de la enfermedad rara "Toxic oil syndrome"
 </p>
-<br>
 <br>
 
 ### Descripción del conjunto de datos
