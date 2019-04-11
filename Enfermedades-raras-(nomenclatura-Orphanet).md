@@ -23,21 +23,21 @@ En la página de cada ER se recupera la siguiente información.
 ### Descripción del conjunto de datos
 El conjunto de datos consta de trece atributos obtenidos de la página web especifica de cada una de las ER, el periodo de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
 
-| Atributo     | Descripción                                                                 |
-|--------------|-----------------------------------------------------------------------------|
-| orphan       | Número orphan para identificar unívocamente la ER                           |
-| name         | Nombre de la ER                                                             |
-| synonyms     | Lista de sinónimos separados por coma                                       |
-| prevalence   | Frecuencia de aparición                                                     |
-| ageOfOnset   | Edad de inicio (Neonatal, Infancy, Childhood, Adolescent, Adult y All Ages) |
-| ICD10        | Codificación de diagnósticos y procedimientos                               |
-| OMIM         | Conjunto de reglas básicas sobre herencia                                   |
-| UMLS         | Sistema de lenguaje médico unificado                                        |
-| MeSH         | Palabras claves de términos médicos                                         |
-| MedDRA       | Diccionario Médico para actividades reguladoras                             |
-| PubMed       | Enlace a artículos científicos sobre la ER en PubMed (sí existe)            |
-| url          | URL correspondiente a la enfermedad                                         |
-| last_updated | Última fecha de actualización de la entrada                                 |
+|   No.   | Atributo     | Descripción                                                                 |
+|---|--------------|-----------------------------------------------------------------------------|
+| 1 | orphan       | Número orphan para identificar unívocamente la ER                           |
+| 2 | name         | Nombre de la ER                                                             |
+| 3 | synonyms     | Lista de sinónimos separados por coma                                       |
+| 4 | prevalence   | Frecuencia de aparición                                                     |
+| 5 | ageOfOnset   | Edad de inicio (Neonatal, Infancy, Childhood, Adolescent, Adult y All Ages) |
+| 6 | ICD10        | Codificación de diagnósticos y procedimientos                               |
+| 7 | OMIM         | Conjunto de reglas básicas sobre herencia                                   |
+| 8 | UMLS         | Sistema de lenguaje médico unificado                                        |
+| 9 | MeSH         | Palabras claves de términos médicos                                         |
+| 10 | MedDRA       | Diccionario Médico para actividades reguladoras                             |
+| 11 | PubMed       | Enlace a artículos científicos sobre la ER en PubMed (sí existe)            |
+| 12 | url          | URL correspondiente a la enfermedad                                         |
+| 13 | last_updated | Última fecha de actualización de la entrada                                 |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png"/><br>
