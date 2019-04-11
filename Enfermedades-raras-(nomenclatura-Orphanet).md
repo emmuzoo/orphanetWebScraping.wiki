@@ -57,4 +57,4 @@ Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
 2. [Códificación ICD10](https://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/index.html?redirect=/ICD9ProviderDiagnosticCodes/08_ICD10.asp)
 3. [Herencia Mendeliana en el Hombre (OMIM)](https://es.wikipedia.org/wiki/Herencia_Mendeliana_en_el_Hombre)
 4. [Motor de Búsqueda "PubMed"](https://www.ncbi.nlm.nih.gov/pubmed/)
-5. [Dictionario Médico para Actividaes Regularias "MeDRA"] (https://www.meddra.org/)
+5. [Dictionario Médico para Actividaes Regularias "MeDRA"](https://www.meddra.org/)
