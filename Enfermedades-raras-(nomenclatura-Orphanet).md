@@ -24,7 +24,7 @@ El conjunto de datos consta de trece atributos obtenidos de la página web espec
 | UMLS         | Sistema de lenguaje médico unificado                                        |
 | MeSH         | Palabras claves de términos médicos                                         |
 | MedDRA       | Diccionario Médico para actividades reguladoras                             |
-| PubMed       | Enlace a PubMed sí existe                                                   |
+| PubMed       | Enlace a artículos científicos sobre la ER en PubMed (sí existe)            |
 | url          | URL correspondiente a la enfermedad                                         |
 | last_updated | Última fecha de actualización de la entrada                                 |
 
@@ -56,3 +56,4 @@ Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
 1. [Portal Web "Orpha net"](https://www.orpha.net)
 2. [Códificación ICD10](https://www.cms.gov/Medicare/Coding/ICD9ProviderDiagnosticCodes/index.html?redirect=/ICD9ProviderDiagnosticCodes/08_ICD10.asp)
 3. [Herencia Mendeliana en el Hombre (OMIM)](https://es.wikipedia.org/wiki/Herencia_Mendeliana_en_el_Hombre)
+4. [Motor de Búsqueda "PubMed"](https://www.ncbi.nlm.nih.gov/pubmed/)
