@@ -103,7 +103,7 @@ En la Figura 4 se muestra el proceso global de web scraping de este trabajo y en
 </p>
 
 ### Contenido
-El conjunto de datos consta de quince atributos y 9401 enfermedades obtenidos desde las página web de cada una de las ER, el período de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
+El conjunto de datos consta de quince atributos y 9346 enfermedades obtenidos desde las página web de cada una de las ER, el período de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
 
 |   No.   | Atributo     | Descripción                                                                 |
 |---|--------------|-----------------------------------------------------------------------------|
