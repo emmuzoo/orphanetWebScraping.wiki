@@ -84,13 +84,16 @@ Los ficheros importantes para la construcción del dataset son los siguientes:
 2.	En el fichero items.py se establecen los campos que va a tener el dataset.
 3.	 En el fichero exporters.py está el código que exporta la información recolectada a un dataset en formato CSV.
 4.	En el fichero orphanet.py está el código del rastreador que recupera la información de las ERs desde del portal de Orphanet.
+
 Para crear el dataset ejecutamos en la línea de comandos lo siguiente:
+
 scrapy crawl orphanet -o report.csv -t csv -s LOG_FILE=orphanCrawl.log
+
 En la Figura 4 se muestra el proceso global de web scraping de este trabajo y en la Figura 5 se muestra la imagen que representa el dataset construido.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/rared_diseases_zebra.png"/><br>
-  <b>Imagen 5.</b> Proceso de web scraping
+  <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/OrphanetScraper.jpg"/><br>
+  <b>Imagen 5.</b> Proceso de web.
 </p>
 
 
@@ -100,7 +103,7 @@ En la Figura 4 se muestra el proceso global de web scraping de este trabajo y en
 </p>
 
 ### Contenido
-El conjunto de datos consta de quince atributos obtenidos de la página web específica de cada una de las ER, el período de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
+El conjunto de datos consta de quince atributos y 9401 enfermedades obtenidos desde las página web de cada una de las ER, el período de tiempo de los datos dependerá de las actualizaciones que se realicen específicamente en cada una y del periodo de ejecución del crawler para extraer la información del portal www.orphanet.com.
 
 |   No.   | Atributo     | Descripción                                                                 |
 |---|--------------|-----------------------------------------------------------------------------|
