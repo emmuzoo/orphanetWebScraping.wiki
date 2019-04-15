@@ -11,14 +11,8 @@ Enfermedades raras (nomenclatura Orphanet)
 ### Descripción
 Para realizar esta trabajo se aplica la técnica de web scraping en la página de [búsqueda de enfermedades raras](https://www.orpha.net/consor/cgi-bin/Disease_Search.php?lng=ES&search=Disease_Search_List) para recuperar la información asociada a cada ER.
 
-En la página de "**búsqueda de ERs**" se accedemos a cada uno de los enlaces de la lista alfabética (ALPHABETICAL LIST) de ERs.
-Cada enlace mostrará una página con un listado de ER. Seguimos cada enlace para acceder a la información particular de cada ER. 
-
-En la página de cada ER se recupera la siguiente información.
-1. Se recupera el nombre de la enfermedad del título de página.
-2. Se recupera la información de la ER (OrphanNum, Synonyms, Prevalence, Age Of Onset, ICD10, OMIM, UMLS MeSH, MedDRA,) de la sección "ORPHA:<OrphaNum>". Donde OrphaNum es el número orphan de un ER.
-3. Se recupera el enlace a PubMed del enlace "Publications in PubMed" en la sección "Additional information".
-4. Se recupera el enlace de la página actual de la ER.
+En la página de "**búsqueda de ERs**" se accedemos a cada uno de los enlaces de la lista alfabética (ALPHABETICAL LIST, punto 1 de la **Imagen 1.**) de ERs.
+Cada enlace mostrará una página con un listado de ER (punto 2 de la **Imagen 1.**). Seguimos cada enlace para acceder a la información particular de cada ER. 
 
 <br>
 <p align="center">
@@ -27,6 +21,13 @@ En la página de cada ER se recupera la siguiente información.
 </p>
 <br>
 <br>
+
+En la página de cada ER se recupera la siguiente información.
+1. Se recupera el nombre de la enfermedad del título de página.
+2. Se recupera la información de la ER (OrphanNum, Synonyms, Prevalence, Age Of Onset, ICD10, OMIM, UMLS MeSH, MedDRA,) de la sección "ORPHA:<OrphaNum>". Donde OrphaNum es el número orphan de un ER.
+3. Se recupera el enlace a PubMed del enlace "Publications in PubMed" en la sección "Additional information".
+4. Se recupera el enlace de la página actual de la ER.
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/disease.PNG"/>
 <img src="https://raw.githubusercontent.com/emmuzoo/orphanetWebScraping/master/aditional_information.PNG"/><br>
